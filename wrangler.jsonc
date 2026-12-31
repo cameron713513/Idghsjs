@@ -1,0 +1,6 @@
+{
+  "name": "rhm-bot",
+  "main": "rhm_worker.js",
+  "compatibility_date": "2026-01-01",
+  "d1_databases": [{ "binding": "DB" }]
+}
